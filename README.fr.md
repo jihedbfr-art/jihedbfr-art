@@ -57,7 +57,7 @@ Connaissance d'ingénierie de production, laboratoires exécutables et biblioth�
 
 | [oda-learning-lab](https://github.com/jihedbfr-art/oda-learning-lab) | Python | 2026-10-19 |
 
-| [openapi-sentinel](https://github.com/jihedbfr-art/openapi-sentinel) | Python | 2026-10-22 |
+| [openapi-sentinel](https://github.com/jihedbfr-art/openapi-sentinel) | Python | 2026-12-13 |
 
 | [component-manifest-lint](https://github.com/jihedbfr-art/component-manifest-lint) | Python | 2026-10-22 |
 
@@ -89,5 +89,5 @@ L'ingénierie n'est pas qu'une question de code, c'est avant tout la maîtrise d
   <br/>
   <sub>Un projet <a href="https://github.com/jihedbfr-art"><b>JihedAiLabs</b></a></sub>
   <br/>
-  <small>Dernière mise à jour : 2026-12-03 23:15:23 UTC</small>
+  <small>Dernière mise à jour : 2026-12-14 11:57:48 UTC</small>
 </div>
