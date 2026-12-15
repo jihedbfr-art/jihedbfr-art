@@ -45,19 +45,19 @@ Connaissance d'ingénierie de production, laboratoires exécutables et biblioth�
 
 | [engineering-library](https://github.com/jihedbfr-art/engineering-library) | Java | 2026-11-27 |
 
-| [bpmn-provisioning-patterns](https://github.com/jihedbfr-art/bpmn-provisioning-patterns) | Java | 2026-10-15 |
+| [bpmn-provisioning-patterns](https://github.com/jihedbfr-art/bpmn-provisioning-patterns) | Java | 2026-12-15 |
 
 | [keycloak-spi-workbench](https://github.com/jihedbfr-art/keycloak-spi-workbench) | Java | 2026-09-29 |
 
-| [spring-keycloak-toolkit](https://github.com/jihedbfr-art/spring-keycloak-toolkit) | Java | 2026-10-22 |
+| [spring-keycloak-toolkit](https://github.com/jihedbfr-art/spring-keycloak-toolkit) | Java | 2026-12-15 |
 
 | [ai-skills](https://github.com/jihedbfr-art/ai-skills) | Python | 2026-12-03 |
 
-| [cyber-skills](https://github.com/jihedbfr-art/cyber-skills) | Python | 2026-12-03 |
+| [cyber-skills](https://github.com/jihedbfr-art/cyber-skills) | Python | 2026-12-15 |
 
 | [oda-learning-lab](https://github.com/jihedbfr-art/oda-learning-lab) | Python | 2026-10-19 |
 
-| [openapi-sentinel](https://github.com/jihedbfr-art/openapi-sentinel) | Python | 2026-12-13 |
+| [openapi-sentinel](https://github.com/jihedbfr-art/openapi-sentinel) | Python | 2026-12-15 |
 
 | [component-manifest-lint](https://github.com/jihedbfr-art/component-manifest-lint) | Python | 2026-10-22 |
 
@@ -89,5 +89,5 @@ L'ingénierie n'est pas qu'une question de code, c'est avant tout la maîtrise d
   <br/>
   <sub>Un projet <a href="https://github.com/jihedbfr-art"><b>JihedAiLabs</b></a></sub>
   <br/>
-  <small>Dernière mise à jour : 2026-12-14 11:57:48 UTC</small>
+  <small>Dernière mise à jour : 2026-12-15 17:56:15 UTC</small>
 </div>
