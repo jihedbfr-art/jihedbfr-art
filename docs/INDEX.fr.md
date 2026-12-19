@@ -35,6 +35,8 @@ Pour la version contexte LLM, consultez [llms.txt](../llms.txt).
 
 | **[keycloak-spi-workbench](https://github.com/jihedbfr-art/keycloak-spi-workbench)** | `workbench` | Custom Keycloak SPIs done properly: real providers, each with tests, no toy examples. |
 
+| **[mcp-attest](https://github.com/jihedbfr-art/mcp-attest)** | `library` | Authorization conformance harness for MCP servers: test a live server against your own policy, as every identity, and produce evidence an auditor can verify. |
+
 | **[mcp-keycloak-guard](https://github.com/jihedbfr-art/mcp-keycloak-guard)** | `library` | Reference MCP server that authorizes every tool call against Keycloak realm roles — per-tool RBAC, not just authenticated/unauthenticated. |
 
 | **[oda-learning-lab](https://github.com/jihedbfr-art/oda-learning-lab)** | `knowledge-base` | Unofficial community learning path for TM Forum's Open Digital Architecture (ODA): bilingual EN/FR modules and labs. Not affiliated with TM Forum. |
