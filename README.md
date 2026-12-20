@@ -49,7 +49,7 @@ Production-grade engineering knowledge, executable labs and reusable Spring libr
 
 | [keycloak-spi-workbench](https://github.com/jihedbfr-art/keycloak-spi-workbench) | Java | 2026-09-29 |
 
-| [spring-keycloak-toolkit](https://github.com/jihedbfr-art/spring-keycloak-toolkit) | Java | 2026-12-15 |
+| [spring-keycloak-toolkit](https://github.com/jihedbfr-art/spring-keycloak-toolkit) | Java | 2026-12-19 |
 
 | [ai-skills](https://github.com/jihedbfr-art/ai-skills) | Python | 2026-12-03 |
 
@@ -57,7 +57,7 @@ Production-grade engineering knowledge, executable labs and reusable Spring libr
 
 | [oda-learning-lab](https://github.com/jihedbfr-art/oda-learning-lab) | Python | 2026-10-19 |
 
-| [openapi-sentinel](https://github.com/jihedbfr-art/openapi-sentinel) | Python | 2026-12-18 |
+| [openapi-sentinel](https://github.com/jihedbfr-art/openapi-sentinel) | Python | 2026-12-19 |
 
 | [component-manifest-lint](https://github.com/jihedbfr-art/component-manifest-lint) | Python | 2026-10-22 |
 
@@ -89,5 +89,5 @@ Engineering is not just about writing code; it is primarily about managing compl
   <br/>
   <sub>A <a href="https://github.com/jihedbfr-art"><b>JihedAiLabs</b></a> project</sub>
   <br/>
-  <small>Last updated: 2026-12-19 03:31:12 UTC</small>
+  <small>Last updated: 2026-12-20 03:13:29 UTC</small>
 </div>
