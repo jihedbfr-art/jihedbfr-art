@@ -43,11 +43,11 @@ Production-grade engineering knowledge, executable labs and reusable Spring libr
 | Repository | Language | Last Push |
 | --- | --- | --- |
 
-| [engineering-library](https://github.com/jihedbfr-art/engineering-library) | Java | 2026-12-22 |
+| [engineering-library](https://github.com/jihedbfr-art/engineering-library) | Java | 2026-12-23 |
 
 | [bpmn-provisioning-patterns](https://github.com/jihedbfr-art/bpmn-provisioning-patterns) | Java | 2026-12-22 |
 
-| [keycloak-spi-workbench](https://github.com/jihedbfr-art/keycloak-spi-workbench) | Java | 2026-12-22 |
+| [keycloak-spi-workbench](https://github.com/jihedbfr-art/keycloak-spi-workbench) | Java | 2026-12-23 |
 
 | [spring-keycloak-toolkit](https://github.com/jihedbfr-art/spring-keycloak-toolkit) | Java | 2026-12-22 |
 
@@ -55,11 +55,11 @@ Production-grade engineering knowledge, executable labs and reusable Spring libr
 
 | [cyber-skills](https://github.com/jihedbfr-art/cyber-skills) | Python | 2026-12-15 |
 
-| [oda-learning-lab](https://github.com/jihedbfr-art/oda-learning-lab) | Python | 2026-10-19 |
+| [oda-learning-lab](https://github.com/jihedbfr-art/oda-learning-lab) | Python | 2026-12-23 |
 
-| [openapi-sentinel](https://github.com/jihedbfr-art/openapi-sentinel) | Python | 2026-12-22 |
+| [openapi-sentinel](https://github.com/jihedbfr-art/openapi-sentinel) | Python | 2026-12-23 |
 
-| [component-manifest-lint](https://github.com/jihedbfr-art/component-manifest-lint) | Python | 2026-10-22 |
+| [component-manifest-lint](https://github.com/jihedbfr-art/component-manifest-lint) | Python | 2026-12-23 |
 
 
 ## Learning paths
@@ -89,5 +89,5 @@ Engineering is not just about writing code; it is primarily about managing compl
   <br/>
   <sub>A <a href="https://github.com/jihedbfr-art"><b>JihedAiLabs</b></a> project</sub>
   <br/>
-  <small>Last updated: 2026-12-23 04:26:00 UTC</small>
+  <small>Last updated: 2026-12-24 04:32:59 UTC</small>
 </div>
